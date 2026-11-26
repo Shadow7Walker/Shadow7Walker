@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Kamalkorak Adhikari</h1>
+  <h1>Kamalkorak Adhikari 💠</h1>
   <p>
     <a href="https://github.com/Shadow7Walker"><img src="./badges/github.svg" alt="GitHub" /></a>
     <a href="https://www.linkedin.com/in/kamalkorak-adhikari74"><img src="./badges/linkedin.svg" alt="LinkedIn" /></a>
